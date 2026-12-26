@@ -1,179 +1,119 @@
-<div align="center">
+<p align="center"><img src="./banner.svg" width="100%" alt="Abhishek Keshri, Full-Stack Developer"></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:1a1a2e&height=180&section=header&text=ABHISHEK%20KESHRI&fontSize=54&fontColor=58a6ff&animation=fadeIn&fontAlignY=36&desc=B.Tech%20CSE%20(AI)%20%E2%80%A2%20Python%20Developer%20%E2%80%A2%20Open-Source%20Builder&descSize=14&descColor=8b949e&descAlignY=58" width="100%"/>
+<p align="center">
+I build complete applications, from interface to database.<br>
+B.Tech in Computer Science (Artificial Intelligence) · Open to full-time roles
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=700&height=40&lines=Building+AI-Powered+Applications+%F0%9F%A4%96;11+LLM+providers%2C+one+API+layer+%F0%9F%A7%A0;Shipping+Backend%2C+ML+%26+Android+projects+%F0%9F%9B%A0%EF%B8%8F;Open+to+Software+Internships+%26+Fresher+Roles+%F0%9F%9A%80)](https://git.io/typing-svg)
+<p align="center">
+<a href="#-about"><code>ABOUT</code></a> ·
+<a href="#-selected_work"><code>PROJECTS</code></a> ·
+<a href="#-stack"><code>STACK</code></a> ·
+<a href="#-on_github"><code>GITHUB</code></a> ·
+<a href="#-connect"><code>CONTACT</code></a>
+</p>
 
-[![GitHub followers](https://img.shields.io/github/followers/keshria-hacker?style=flat-square&color=58a6ff&labelColor=0d1117&label=followers)](https://github.com/keshria-hacker)&nbsp;![Profile Views](https://komarev.com/ghpvc/?username=keshria-hacker&style=flat-square&color=58a6ff&label=profile+views)
+<h3 align="center"><code>// ABOUT</code></h3>
 
-</div>
+I’m Abhishek, a Computer Science student specialising in Artificial Intelligence. I like taking an idea all the way from the interface to the API, the database and the release.
 
----
+My main interest is making language models useful in real software: connecting providers, running models locally, answering questions from documents and keeping user data private.
 
-```
-❯ whoami
-```
+<p align="center"><img src="./terminal.svg" width="100%" alt="About Abhishek: B.Tech CSE AI, open to full-time roles"></p>
 
-<table><tr><td width="50%" valign="top">
+<h3 align="center"><code>// SELECTED_WORK</code></h3>
 
-```yaml
-# identity.yml
-name      : Abhishek Keshri
-degree    : B.Tech CSE (AI), 2023-2027
-college   : NSHM Knowledge Campus (MAKAUT)
-location  : Durgapur, West Bengal, India
-strengths :
-  - Python, DSA & Mathematics
-  - Backend & AI/ML (LLMs, RAG)
-  - Native Android (Kotlin)
-seeking   : Software internship / fresher role
-languages : Hindi, English, Bengali
-```
+<p align="center">
+<a href="https://github.com/keshria-hacker/sangam"><img src="./sangam.svg" width="49%" alt="SANGAM: One private workspace for cloud and local LLMs."></a>
+<a href="https://github.com/keshria-hacker/SplitPay-Android"><img src="./splitpay.svg" width="49%" alt="SPLITPAY: Android UPI payments with QR scanning. In beta."></a>
+<a href="https://github.com/keshria-hacker/student-placement-analysis"><img src="./placement.svg" width="49%" alt="PLACEMENT ANALYSIS: Student placement data analysis with machine learning."></a>
+<a href="https://github.com/keshria-hacker/JanNetra"><img src="./jannetra.svg" width="49%" alt="JANNETRA: Public corruption reporting. In active development."></a>
+</p>
 
-</td><td width="50%" valign="top">
+<details>
+<summary><b>Sangam</b> · one workspace for many language models</summary>
 
-```python
-# profile.py
-class Abhishek:
-    degree = "B.Tech CSE (AI)"
-    stack  = ["Python", "FastAPI",
-              "Flask", "Kotlin",
-              "ChromaDB", "Docker"]
-    open_source = "3+ MIT-licensed repos"
+Switching between AI services is tedious, so Sangam brings them into one interface.
 
-    def mission(self) -> str:
-        return "Design, build and ship."
+- Works with cloud providers and with local models through Ollama.
+- Streams responses in real time.
+- Supports document chat using retrieval-augmented generation.
+- Includes web search, plus custom skills and plugins.
 
-    def status(self) -> str:
-        return "Open to work 🚀"
-```
+</details>
 
-</td></tr></table>
+<details>
+<summary><b>SplitPay</b> · Android UPI payments</summary>
 
----
+- Scans QR codes live, including inverted ones.
+- Validates UPI links before opening them.
+- Released in beta under the MIT licence.
 
-```
-❯ ls ./tech-stack
-```
+</details>
 
-<div align="center">
+<details>
+<summary><b>Student Placement Analysis</b> · data and machine learning</summary>
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
-![C++](https://img.shields.io/badge/C%2FC++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![Kotlin](https://img.shields.io/badge/Kotlin-0d1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+A web application that brings student placement data and a machine learning component together.
 
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Flask](https://img.shields.io/badge/Flask-0d1117?style=for-the-badge&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=003B57)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![pandas](https://img.shields.io/badge/pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=013243)
-![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=white)
-![OpenAI](https://img.shields.io/badge/LLM_APIs-0d1117?style=for-the-badge&logo=openai&logoColor=white)
+</details>
 
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-![Android Studio](https://img.shields.io/badge/Android_Studio-0d1117?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
+<details>
+<summary><b>JanNetra</b> · public reporting of corruption</summary>
 
-</div>
+A platform that lets people share reports of corruption online. It has an Android app and is under active development, with recent work on account recovery and report delivery.
 
-**Also:** ChromaDB · LiteLLM · SQLAlchemy · Alembic · SSE streaming · RAG · Gradle (Kotlin DSL) · ProGuard · Chart.js · Data Structures & Algorithms · DBMS · OOP · Operating Systems
+</details>
 
----
+<h3 align="center"><code>// SPOTLIGHT</code></h3>
 
-```
-❯ cat ./projects/featured.md
-```
+<p align="center"><img src="./architecture.svg" width="100%" alt="Sangam architecture diagram"></p>
 
-### 🤖 [Sangam: Universal AI Chat Platform](https://github.com/keshria-hacker/sangam) &nbsp;`flagship`
+<h3 align="center"><code>// STACK</code></h3>
 
-> Privacy-first AI workspace that puts 11 cloud and local LLM providers behind one API layer.
+<p align="center"><img src="./stack.svg" width="100%" alt="Tech stack"></p>
 
-- **Multi-provider:** OpenAI, Anthropic, Gemini, Groq, NVIDIA NIM, OpenRouter, Ollama and more, with real-time token streaming over Server-Sent Events.
-- **Document chat (RAG):** text extraction from PDF, DOCX, XLSX, PPTX, CSV and code, then chunking, embedding and retrieval with ChromaDB.
-- **Secure by design:** async backend with SQLAlchemy + Alembic migrations, encrypted API keys, scrypt password hashing, CSRF protection, rate limiting and prompt-injection detection.
-- **Production-minded:** Docker/Compose, GitHub Actions CI with an enforced test-coverage gate, vanilla-JS frontend with light/dark themes.
+<h3 align="center"><code>// ON_GITHUB</code></h3>
 
-`Python` · `FastAPI` · `ChromaDB` · `SQLAlchemy` · `Docker`
+- **Build in public:** my projects live here, from AI tools to Android apps.
+- **Work through pull requests:** changes to apps such as JanNetra are merged this way.
+- **Publish releases:** SplitPay has tagged beta releases.
+- **Share openly:** Sangam is open source.
 
-<br>
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=keshria-hacker&theme=tokyonight" width="100%" alt="GitHub profile summary">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=keshria-hacker&theme=tokyonight" width="49%" alt="Repositories by language">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=keshria-hacker&theme=tokyonight" width="49%" alt="Commits by language">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=keshria-hacker&theme=tokyonight" width="49%" alt="GitHub statistics">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=keshria-hacker&theme=tokyonight" width="49%" alt="Most active hours">
+</p>
 
-### 🎓 [Student Placement Analysis System](https://github.com/keshria-hacker/student-placement-analysis)
+<p align="center">
+<a href="https://github.com/keshria-hacker/sangam/commits"><img src="https://img.shields.io/github/last-commit/keshria-hacker/sangam?style=flat-square&label=Sangam&labelColor=05070f&color=00e5ff" alt="Last commit to sangam"></a>
+<a href="https://github.com/keshria-hacker/JanNetra/commits"><img src="https://img.shields.io/github/last-commit/keshria-hacker/JanNetra?style=flat-square&label=JanNetra&labelColor=05070f&color=00e5ff" alt="Last commit to JanNetra"></a>
+<a href="https://github.com/keshria-hacker/SplitPay-Android/commits"><img src="https://img.shields.io/github/last-commit/keshria-hacker/SplitPay-Android?style=flat-square&label=SplitPay&labelColor=05070f&color=00e5ff" alt="Last commit to SplitPay-Android"></a>
+<a href="https://github.com/keshria-hacker/student-placement-analysis/commits"><img src="https://img.shields.io/github/last-commit/keshria-hacker/student-placement-analysis?style=flat-square&label=Placement&labelColor=05070f&color=00e5ff" alt="Last commit to student-placement-analysis"></a>
+</p>
 
-> ML-powered web app that predicts a student's placement chances and recommends skills to close gaps.
+<h3 align="center"><code>// ACTIVITY</code></h3>
 
-- Trained a **Random Forest** classifier with feature scaling on a 600-record dataset.
-- Login/registration (Flask-Login), student and placement-drive management, a **Chart.js** analytics dashboard and a skill-gap recommendation feature.
+<p align="center"><img src="https://streak-stats.demolab.com/?user=keshria-hacker&background=05070F&ring=00E5FF&fire=FF2BD6&currStreakLabel=00E5FF&sideLabels=E6F1FF&currStreakNum=E6F1FF&sideNums=E6F1FF&dates=8BA0BD&hide_border=true" alt="GitHub streak"></p>
 
-`Flask` · `scikit-learn` · `Chart.js`
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=keshria-hacker&bg_color=05070f&color=00e5ff&line=ff2bd6&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution graph"></p>
 
-<br>
+<h3 align="center"><code>// WHAT_I_FOCUS_ON</code></h3>
 
-### 💸 [SplitPay: Android App](https://github.com/keshria-hacker/SplitPay-Android)
+- **Full-stack delivery:** interface, API, database and deployment.
+- **Applied AI:** language model integration and retrieval-augmented generation.
+- **Privacy:** local models as a real option.
+- **Shipping:** releasing early and improving from there.
 
-> Splits one large UPI payment into smaller parts and pays each through your installed UPI app.
+<h3 align="center"><code>// LOOKING_FOR</code></h3>
 
-- Native Android app, **released as public beta (v1.0 to v1.2)**, using Android intents.
-- Exact integer split arithmetic, QR scanning/generation and a JavaScript-Kotlin bridge; fully offline with no network requests.
+I’m looking for a **full-time full-stack developer role** where I can build real products and learn from a strong team. If that sounds useful to you, please get in touch.
 
-`Kotlin` · `WebView` · `JavaScript`
+<h3 align="center"><code>// CONNECT</code></h3>
 
----
+<p align="center"><a href="https://github.com/keshria-hacker?tab=repositories"><b>Repositories</b></a></p>
 
-```
-❯ cat ./experience.log
-```
-
-| Role | Where | When |
-|---|---|---|
-| Python Programming, Industrial Training & Internship | Ardent Computech Pvt. Ltd., Durgapur | Aug 2026 |
-| Advanced Mathematics Problem Solver (part-time) | Chegg India | Completed |
-| Electrician: wiring, installation, fault finding (self-employed, part-time) | Durgapur | Ongoing |
-
-**Open source:** maintaining 3+ public repositories under the MIT License, with versioned releases and merged pull requests on Sangam and SplitPay.
-
-**Off the keyboard:** building RC planes and cars, an automatic writing machine, amplifiers and other electronics projects.
-
----
-
-```
-❯ gh stats --user keshria-hacker
-```
-
-<div align="center">
-
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=keshria-hacker&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e&ring_color=58a6ff&count_private=true"/>&nbsp;<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keshria-hacker&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=keshria-hacker&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=1a1a2e&ring=58a6ff&fire=ff6b6b&currStreakNum=ffffff&sideNums=8b949e&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e"/>
-
-</div>
-
----
-
-```
-❯ ping abhishek --connect
-```
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/keshria--hacker-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/keshria-hacker)&nbsp;
-[![Email](https://img.shields.io/badge/keshriahacker@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:keshriahacker@gmail.com)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/abhishek-keshri-002062280)
-
-```
-╔════════════════════════════════════════╗
-║   Open to internships & fresher roles  ║
-║        Let's build something 🚀        ║
-╚════════════════════════════════════════╝
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,50:0f2027,100:0d1117&height=90&section=footer" width="100%"/>
-
-</div>
+<p align="center"><img src="./footer.svg" width="100%" alt="Let’s build something"></p>
